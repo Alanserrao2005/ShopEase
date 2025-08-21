@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopEase - Online Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>ShopEase</h1>
+
+    <div class="controls">
+      <input type="text" id="searchBar" placeholder="Search products..." />
+
+      <!-- Category Filter -->
+      <select id="categoryFilter" aria-label="Filter by category">
+        <option value="all">All Categories</option>
+        <option value="Apparel & Accessories">Apparel & Accessories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Home Goods & Furniture">Home Goods & Furniture</option>
+        <option value="Beauty & Health">Beauty & Health</option>
+        <option value="Sports & Outdoors">Sports & Outdoors</option>
+        <option value="Toys & Games">Toys & Games</option>
+        <option value="Books & Media">Books & Media</option>
+        <option value="Food & Beverages">Food & Beverages</option>
+      </select>
+
+      <button id="cartBtn" aria-haspopup="dialog">🛒 Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" role="banner">
+    <div class="hero-inner">
+      <h2>Welcome to ShopEase</h2>
+      <p>Discover fashion, gadgets, beauty, home goods & more</p>
+      <a class="cta" href="#productGrid">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <main>
+    <h2 class="section-title">Products</h2>
+    <div id="productGrid" class="product-grid" role="list"></div>
+  </main>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTopBtn" title="Back to top">⬆</button>
+
+  <!-- Modal for Product Details -->
+  <div id="productModal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-content" role="document">
+      <button class="close" aria-label="Close details" onclick="closeModal()">&times;</button>
+      <div id="modalDetails"></div>
+    </div>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-content" role="document">
+      <button class="close" aria-label="Close cart" onclick="closeCart()">&times;</button>
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <p>Total: $<span id="cartTotal">0.00</span></p>
+      <div class="cart-actions">
+        <button onclick="checkout()" class="checkout-btn">Proceed to Checkout</button>
+        <button onclick="clearCart()" class="clear-btn">Clear Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

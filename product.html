@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">ShopEase</a>
+    <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+  </header>
+
+  <main class="product-page">
+    <div class="product-image">
+      <img id="mainImg" src="images/shoes1.jpg" alt="Product">
+      <div class="thumbs">
+        <img src="images/shoes1.jpg" onclick="changeImg(this)">
+        <img src="images/shoes2.jpg" onclick="changeImg(this)">
+      </div>
+    </div>
+    <div class="product-info">
+      <h2>Sneakers</h2>
+      <p class="price">$59.99</p>
+      <label>Quantity:
+        <input type="number" id="qty" value="1" min="1">
+      </label>
+      <button class="btn" onclick="addToCart(1)">Add to Cart</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
